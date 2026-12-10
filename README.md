@@ -138,7 +138,7 @@ The [physics ledger](https://api.energyaisolution.com/physics) presents platform
 
 ## Manifests
 
-Both manifests in [`manifests/`](manifests/) describe **v1.4.1** (2026-12-10: a free key now includes 100 informational calls per day; tools and prices unchanged). The official registry lists v1.4.0 until v1.4.1 is published there. Registry presence and endpoint responses are availability evidence; they do not establish adoption, paid delivery, repeat use or revenue.
+Both manifests in [`manifests/`](manifests/) describe **v1.4.1** (2026-12-10: a free key now includes 100 informational calls per day; tools and prices unchanged). Published to the official MCP Registry on 2026-12-10. Registry presence and endpoint responses are availability evidence; they do not establish adoption, paid delivery, repeat use or revenue.
 
 This repository contains documentation and client examples. The service is hosted separately; merging these files does not publish a registry version, deploy the service or activate a customer account.
 
