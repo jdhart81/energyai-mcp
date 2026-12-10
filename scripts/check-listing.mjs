@@ -26,6 +26,9 @@ const block = readme.split('<!-- tool-count:start')[1]?.split('<!-- tool-count:e
 check(block.includes(`**${c.total} tools:** ${c.noKey} work with no key`), 'README count block disagrees with manifest');
 check(block.includes(main._meta[META].priceLine), 'README price line disagrees with manifest');
 check(readme.includes(`${c.noKey} tools need no key to start`), 'README intro count disagrees');
+check(readme.includes(`${c.total} tools in all: ${c.noKey} work with no key, ${c.freeWithKey} more are free with a free key. ${c.paid} paid tools`), 'README long description count disagrees');
+check(readme.includes('claude mcp add --transport http energyai https://api.energyaisolution.com/mcp'), 'README is missing the remote install line');
+for (const doc of ['README.md', 'AGENTS.md']) check(!/\bfive informational tools\b/.test(read(doc)), `${doc} says five informational tools; the anonymous allowance covers six`);
 check(readme.includes(`**v${main.version}**`), 'README manifest version disagrees');
 check(read('llms.txt').includes(`Tools: ${c.total} in all. ${c.noKey} with no key, ${c.freeWithKey} more free with a free key, ${c.paid} paid`), 'llms.txt count disagrees');
 const tableRows = (h) => (readme.split(h)[1] ?? '').split('\n### ')[0].split('\n').filter((l) => /^\| `/.test(l)).length;
