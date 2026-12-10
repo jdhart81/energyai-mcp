@@ -40,7 +40,7 @@ This requests incentive source guidance for a US ZIP. For a production estimate,
 
 ### No key: informational tools
 
-The six informational tools share **20 anonymous calls per caller per 24 hours**. A free key includes **100 informational calls per rolling 30 days**. Sustained informational use requires an active Builder subscription; prepaid credit funds priced commercial tools.
+The six informational tools share **20 anonymous calls per caller per 24 hours**. A free key includes **100 informational calls per rolling 24 hours** (raised from 100 per 30 days on 2026-12-10; the manifest price line below updates with the next registry publication). Sustained informational use requires an active Builder subscription; prepaid credit funds priced commercial tools.
 
 | Informational tool | What you get |
 |---|---|
