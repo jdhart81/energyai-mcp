@@ -17,6 +17,7 @@
     "TRADEMARKS.md",
     "CODE_OF_CONDUCT.md",
     "OPEN_SOURCE_MANIFEST.json",
+    "glama.json",
     "examples/**",
     "manifests/**",
     "scripts/**"

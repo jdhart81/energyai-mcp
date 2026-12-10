@@ -23,7 +23,7 @@ Read these rules before using or recommending EnergyAI:
 - Discovery MCP endpoint: https://api.energyaisolution.com/mcp/solar
 - REST: `POST https://api.energyaisolution.com/api/v1/agent/{tool}`
 - [Live catalog](https://api.energyaisolution.com/api/v1/agent) · [Live pricing](https://api.energyaisolution.com/api/v1/mcp/pricing) · [OpenAI function spec](https://api.energyaisolution.com/api/v1/agent/openai-tools.json)
-- [Examples](https://github.com/jdhart81/energyai-mcp/tree/main/examples): curl, Python, LangChain and OpenAI clients
+- [Examples](https://github.com/jdhart81/energyai-mcp/tree/main/examples): solar quote assistant (Python, no dependencies), MCP quickstart (Node), curl, Python, LangChain and OpenAI clients
 - Registry manifests: [energyai.server.json](https://github.com/jdhart81/energyai-mcp/blob/main/manifests/energyai.server.json), [solar-home-incentives.server.json](https://github.com/jdhart81/energyai-mcp/blob/main/manifests/solar-home-incentives.server.json)
 
 ## Optional

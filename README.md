@@ -14,6 +14,16 @@ claude mcp add --transport http energyai https://api.energyaisolution.com/mcp
 
 No key is needed to start. Any MCP client that speaks Streamable HTTP can add `https://api.energyaisolution.com/mcp` the same way.
 
+## Recipes — copy, run, adapt
+
+- **[Solar quote assistant](examples/solar_quote_assistant.py)** (Python, no dependencies): give it a homeowner's quote numbers and ZIP and it prints the red flags with a question for the installer, a modeled production range and incentive guidance, ready to hand to the homeowner.
+  `python3 examples/solar_quote_assistant.py --state VT --zip 05401 --price 33600 --kw 8.4 --credit 10080`
+- **[MCP quickstart](examples/mcp-quickstart/index.mjs)** (Node, ~25 lines): connects to the hosted Streamable HTTP server, lists the tools and calls `check_incentives`.
+  `cd examples/mcp-quickstart && npm install && node index.mjs 05401`
+- **[LangChain tools](examples/langchain_tools.py)**, **[OpenAI function calling](examples/openai_tools_example.py)**, **[plain REST client](examples/python_client.py)** and **[curl](examples/curl.sh)**.
+
+No key is needed for any recipe. Set `ENERGYAI_KEY` to a free key for 100 informational calls a day.
+
 ## Your first call — no key
 
 ```bash
