@@ -2,9 +2,17 @@
 
 **Solar, heat pump and battery decisions for agents: incentives, estimates, quote review, installers.** By [Viridis LLC](https://energyaisolution.com).
 
-EnergyAI helps an agent answer a homeowner's energy questions and act on them. Check solar, heat pump, battery and weatherization incentives by state and ZIP, estimate solar production, read 98 plain-language guides, find local installers, and send a homeowner to an independent human review of their installer quote. 34 tools in all: 16 work with no key, 7 more are free with a free key. 11 paid tools, from $0.02 to $1.00 per call, add a full power screen, project roadmaps and installer quote review. Remote server over Streamable HTTP: claude mcp add --transport http energyai https://api.energyaisolution.com/mcp
+EnergyAI helps an agent answer a homeowner's energy questions and act on them. Check solar, heat pump, battery and weatherization incentives by state and ZIP, estimate solar production, read 98 plain-language guides, find local installers, and send a homeowner to an independent human review of their installer quote. 35 tools in all: 17 work with no key, 7 more are free with a free key. 11 paid tools, from $0.02 to $1.00 per call, add a full power screen, project roadmaps and installer quote review. Remote server over Streamable HTTP: claude mcp add --transport http energyai https://api.energyaisolution.com/mcp
 
 The public catalog supports solar, weatherization, EV charging, home batteries and heat-pump planning. 17 tools need no key to start. Estimates and scores use supplied facts and stated assumptions; they do not establish site suitability, incentive eligibility, installation approval or verified savings.
+
+## Install — remote server, Streamable HTTP
+
+```bash
+claude mcp add --transport http energyai https://api.energyaisolution.com/mcp
+```
+
+No key is needed to start. Any MCP client that speaks Streamable HTTP can add `https://api.energyaisolution.com/mcp` the same way.
 
 ## Your first call — no key
 
@@ -32,7 +40,7 @@ This requests incentive source guidance for a US ZIP. For a production estimate,
 
 ### No key: informational tools
 
-The five informational tools share **20 anonymous calls per caller per 24 hours**. A free key includes **100 informational calls per rolling 30 days**. Sustained informational use requires an active Builder subscription; prepaid credit funds priced commercial tools.
+The six informational tools share **20 anonymous calls per caller per 24 hours**. A free key includes **100 informational calls per rolling 30 days**. Sustained informational use requires an active Builder subscription; prepaid credit funds priced commercial tools.
 
 | Informational tool | What you get |
 |---|---|
@@ -69,23 +77,23 @@ The five informational tools share **20 anonymous calls per caller per 24 hours*
 | `create_energy_node_roadmap_checkout` | A homeowner-facing checkout link for the full roadmap. |
 | `get_eta_i_metric` | The platform intelligence-efficiency metric. |
 | `record_quote_review_outcome` | Records operator-confirmed usefulness of a completed quote review. |
-| `submit_contractor_match_request` | A consented installer lead for a completed assessment. |
+| `submit_contractor_match_request` | A consented installer lead for a completed assessment. Without an assessment, use the free `route_lead`. |
 
 ### Paid (11), per call from prepaid balance
 
-| Tool | Price |
-|---|---|
-| `get_energy_incentives` | $0.02 |
-| `generate_energy_recommendation_preview` | $0.05 |
-| `get_energy_node_score` | $0.05 |
-| `match_installers` | $0.05 |
-| `bootstrap_energy_project` | $0.10 |
-| `get_energy_node_roadmap` | $0.10 |
-| `review_installer_quote` | $0.10 |
-| `generate_intelligence_bound_report` | $0.25 |
-| `get_information_theoretic_recommendation` | $0.25 |
-| `run_power_screen` | $1.00 |
-| `get_anonymized_dataset_sample` | $1.00 |
+| Tool | Price | When to use it instead of a free tool |
+|---|---|---|
+| `get_energy_incentives` | $0.02 | Needs a completed `assessmentId`. For a quick answer from a ZIP, use the free `check_incentives`. |
+| `generate_energy_recommendation_preview` | $0.05 | — |
+| `get_energy_node_score` | $0.05 | Reads the saved score of a completed assessment. For an instant score from whatever facts you have, use the free `get_node_score`. |
+| `match_installers` | $0.05 | EnergyAI-approved partner installers only; not charged when none match. For publicly rated local companies anywhere in the US, use the free `find_local_installers`. |
+| `bootstrap_energy_project` | $0.10 | — |
+| `get_energy_node_roadmap` | $0.10 | — |
+| `review_installer_quote` | $0.10 | Reads the whole quote text. For a free check from a few numbers, call `check_quote_red_flags` first. |
+| `generate_intelligence_bound_report` | $0.25 | — |
+| `get_information_theoretic_recommendation` | $0.25 | — |
+| `run_power_screen` | $1.00 | — |
+| `get_anonymized_dataset_sample` | $1.00 | — |
 
 Hourly safety limits also apply: 120 calls per caller, with `route_lead` limited to 10 per hour. Read each tool's schema and consent requirements before submitting information or requesting a key.
 

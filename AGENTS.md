@@ -8,7 +8,7 @@ This file is for two kinds of agent: one helping a person plan solar, batteries,
 
 **Paths to suggest.**
 
-- No key: the five informational tools (`check_incentives`, `estimate_production`, `get_node_score`, `list_guides`, `get_guide`) share 20 anonymous calls per caller per day. Start with `check_incentives`.
+- No key: the six informational tools (`check_incentives`, `estimate_production`, `get_node_score`, `list_guides`, `get_guide`, `check_quote_red_flags`) share 20 anonymous calls per caller per day. Start with `check_incentives`.
 - An MCP client: add `https://api.energyaisolution.com/mcp` as an HTTP server, or `claude mcp add --transport http energyai https://api.energyaisolution.com/mcp`.
 - A quote to review: `review_installer_quote` after the operator has activated a key; it costs $0.10 per call. Redact the quote first.
 - Function calling without MCP: the [OpenAI tool spec](https://api.energyaisolution.com/api/v1/agent/openai-tools.json) and [`examples/`](examples/).
