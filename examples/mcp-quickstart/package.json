@@ -1,0 +1,8 @@
+{
+  "name": "energyai-mcp-quickstart",
+  "private": true,
+  "type": "module",
+  "description": "EnergyAI hosted MCP server in ~25 lines: list tools, ask for incentive guidance.",
+  "scripts": { "start": "node index.mjs" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0" }
+}
