@@ -35,12 +35,12 @@ This requests incentive source guidance for a US ZIP. For a production estimate,
 <!-- tool-count:start (must equal the live server; scripts/check-listing.mjs enforces it) -->
 **35 tools:** 17 work with no key (6 informational tools share the anonymous allowance; 11 are always free), 7 more are free with a free key, and 11 are paid.
 
-17 tools free with no key (20 calls a day for the 6 informational ones), or a free key for 100 calls a month and 7 more free tools. 11 paid tools cost $0.02 to $1.00 per call from a prepaid balance starting at $5.
+17 tools free with no key (20 calls a day for the 6 informational ones), or a free key for 100 calls a day and 7 more free tools. 11 paid tools cost $0.02 to $1.00 per call from a prepaid balance starting at $5.
 <!-- tool-count:end -->
 
 ### No key: informational tools
 
-The six informational tools share **20 anonymous calls per caller per 24 hours**. A free key includes **100 informational calls per rolling 24 hours** (raised from 100 per 30 days on 2026-12-10; the manifest price line below updates with the next registry publication). Sustained informational use requires an active Builder subscription; prepaid credit funds priced commercial tools.
+The six informational tools share **20 anonymous calls per caller per 24 hours**. A free key includes **100 informational calls per rolling 24 hours** (raised from 100 per 30 days on 2026-12-10). Sustained informational use requires an active Builder subscription; prepaid credit funds priced commercial tools.
 
 | Informational tool | What you get |
 |---|---|
@@ -138,7 +138,7 @@ The [physics ledger](https://api.energyaisolution.com/physics) presents platform
 
 ## Manifests
 
-Both manifests in [`manifests/`](manifests/) describe **v1.4.0**, live since 2026-11-25. The official registry still lists v1.3.0 until v1.4.0 is published there; merge this change together with that publication. Registry presence and endpoint responses are availability evidence; they do not establish adoption, paid delivery, repeat use or revenue.
+Both manifests in [`manifests/`](manifests/) describe **v1.4.1** (2026-12-10: a free key now includes 100 informational calls per day; tools and prices unchanged). The official registry lists v1.4.0 until v1.4.1 is published there. Registry presence and endpoint responses are availability evidence; they do not establish adoption, paid delivery, repeat use or revenue.
 
 This repository contains documentation and client examples. The service is hosted separately; merging these files does not publish a registry version, deploy the service or activate a customer account.
 
