@@ -6,7 +6,7 @@
     "url": "https://github.com/jdhart81/energyai-mcp",
     "source": "github"
   },
-  "version": "1.4.0",
+  "version": "1.4.1",
   "websiteUrl": "https://energyaisolution.com/agents",
   "remotes": [
     {
@@ -14,7 +14,7 @@
       "url": "https://api.energyaisolution.com/mcp/solar",
       "headers": [
         {
-          "description": "Optional Bearer key. Start with 20 anonymous informational calls/24h; free key: 100/30d. Operator-authorized activation includes three eligible commercial trials on the full endpoint. Builder: $19/month with $20 tool credit. Live pricing and supported jobs: /agents.",
+          "description": "Optional Bearer key. Start with 20 anonymous informational calls/24h; free key: 100/24h. Operator-authorized activation includes three eligible commercial trials on the full endpoint. Builder: $19/month with $20 tool credit. Live pricing and supported jobs: /agents.",
           "isSecret": true,
           "name": "Authorization"
         }
