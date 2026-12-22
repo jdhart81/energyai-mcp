@@ -14,7 +14,7 @@ description: Plan solar, a home battery, a heat pump, EV charging or weatherizat
 
 ## Sending details to installers
 
-Only when the person asks for it: get `consentTextForRouting` from `check_incentives`, show it word for word, and wait for their agreement. Then call `route_lead` with that text and the time they agreed. Without agreement, offer `get_quote_link`.
+Only when the person asks for it: get `consentTextForRouting` from `check_incentives`, show it word for word, and wait for their agreement. Then call `route_lead` with that text and the time they agreed. Without agreement, offer `get_quote_link`. Disclose the referral interest: with a key attached, `route_lead` may earn that account 20% credit when an installer pays, and `get_quote_link` 20% non-cash EnergyAI tool credit after a verified purchase.
 
 ## Money, terms and keys
 
