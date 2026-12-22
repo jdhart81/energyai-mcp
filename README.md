@@ -14,6 +14,17 @@ claude mcp add --transport http energyai https://api.energyaisolution.com/mcp
 
 No key is needed to start. Any MCP client that speaks Streamable HTTP can add `https://api.energyaisolution.com/mcp` the same way.
 
+## Claude plugin
+
+In Claude Code, install the server and two skills (quote check, home energy plan) together:
+
+```
+/plugin marketplace add jdhart81/energyai-mcp
+/plugin install energyai@viridis-energyai
+```
+
+Details: [`plugins/energyai`](plugins/energyai/README.md).
+
 ## Recipes — copy, run, adapt
 
 - **[Solar quote assistant](examples/solar_quote_assistant.py)** (Python, no dependencies): give it a homeowner's quote numbers and ZIP and it prints the red flags with a question for the installer, a modeled production range and incentive guidance, ready to hand to the homeowner.

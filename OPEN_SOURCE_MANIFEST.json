@@ -20,6 +20,8 @@
     "glama.json",
     "examples/**",
     "manifests/**",
+    ".claude-plugin/**",
+    "plugins/**",
     "scripts/**"
   ],
   "exclude": [
