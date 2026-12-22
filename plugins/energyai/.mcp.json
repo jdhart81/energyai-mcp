@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "energyai": {
+      "type": "http",
+      "url": "https://api.energyaisolution.com/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.api_key}" }
+    }
+  }
+}

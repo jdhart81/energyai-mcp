@@ -1,0 +1,25 @@
+{
+  "name": "energyai",
+  "displayName": "EnergyAI",
+  "version": "1.0.0",
+  "description": "Solar, heat pump and battery help: incentives, production estimates, installer quote checks and local installers",
+  "author": { "name": "Viridis LLC", "url": "https://energyaisolution.com" },
+  "homepage": "https://energyaisolution.com/agents",
+  "repository": "https://github.com/jdhart81/energyai-mcp",
+  "license": "MIT",
+  "keywords": ["solar", "heat pump", "battery", "incentives", "quote review", "installers", "energy"],
+  "privacyPolicyUrl": "https://energyaisolution.com/privacy",
+  "termsOfServiceUrl": "https://energyaisolution.com/terms",
+  "documentationUrl": "https://energyaisolution.com/agents",
+  "supportUrl": "https://github.com/jdhart81/energyai-mcp/issues",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "EnergyAI API key (optional)",
+      "description": "Leave empty to use the free no-key tools. A key raises the free allowance and unlocks paid tools: https://energyaisolution.com/agents",
+      "sensitive": true,
+      "required": false,
+      "default": ""
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "viridis-energyai",
+  "description": "EnergyAI by Viridis: home-energy planning for Claude",
+  "owner": { "name": "Viridis LLC", "url": "https://energyaisolution.com" },
+  "plugins": [
+    {
+      "name": "energyai",
+      "source": "./plugins/energyai",
+      "description": "Solar, heat pump and battery help: incentives, production estimates, quote checks and local installers"
+    }
+  ]
+}
