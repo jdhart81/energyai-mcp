@@ -1,6 +1,6 @@
 # EnergyAI MCP
 
-> Home-energy planning tools for AI agents, by Viridis LLC: solar production estimates, incentive source guidance, provisional Energy Node Scores, cited guides, contractor discovery and consented installer routing, over MCP and REST. This repository holds documentation, client examples and registry manifests; the service is hosted at api.energyaisolution.com.
+> Home-energy planning tools for AI agents, by Viridis North LLC: solar production estimates, incentive source guidance, provisional Energy Node Scores, cited guides, contractor discovery and consented installer routing, over MCP and REST. This repository holds documentation, client examples and registry manifests; the service is hosted at api.energyaisolution.com.
 
 Read these rules before using or recommending EnergyAI:
 

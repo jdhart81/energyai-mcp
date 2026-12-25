@@ -1,6 +1,6 @@
 # EnergyAI plugin for Claude
 
-Home-energy planning inside Claude: solar, home batteries, heat pumps, EV charging and weatherization. By [Viridis LLC](https://energyaisolution.com).
+Home-energy planning inside Claude: solar, home batteries, heat pumps, EV charging and weatherization. By [Viridis North LLC](https://energyaisolution.com).
 
 ## Install in Claude Code
 

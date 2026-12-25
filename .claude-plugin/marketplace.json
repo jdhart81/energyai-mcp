@@ -1,7 +1,7 @@
 {
   "name": "viridis-energyai",
   "description": "EnergyAI by Viridis: home-energy planning for Claude",
-  "owner": { "name": "Viridis LLC", "url": "https://energyaisolution.com" },
+  "owner": { "name": "Viridis North LLC", "url": "https://energyaisolution.com" },
   "plugins": [
     {
       "name": "energyai",
