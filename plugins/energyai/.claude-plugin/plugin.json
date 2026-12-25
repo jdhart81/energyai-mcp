@@ -3,7 +3,7 @@
   "displayName": "EnergyAI",
   "version": "1.0.0",
   "description": "Solar, heat pump and battery help: incentives, production estimates, installer quote checks and local installers",
-  "author": { "name": "Viridis LLC", "url": "https://energyaisolution.com" },
+  "author": { "name": "Viridis North LLC", "url": "https://energyaisolution.com" },
   "homepage": "https://energyaisolution.com/agents",
   "repository": "https://github.com/jdhart81/energyai-mcp",
   "license": "MIT",
